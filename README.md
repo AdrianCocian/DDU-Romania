@@ -1,8 +1,8 @@
-# DDU-Romania: Dirofilaria development units and transmission seasons in Romania, 2005–2024
+# DDU-Romania: Dirofilarial Development Units (DDU) and transmission seasons in Romania, 2005–2024
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18843229.svg)](https://doi.org/10.5281/zenodo.18843229)
 
-Code and outputs of the study *Comparative modelling of Dirofilaria spp. transmission risk (2005–2024) using DDU*
+Code and outputs of the study *Comparative modeling of Dirofilaria spp. transmission risk (2005-2024) using DDU*
 (A. I. Cocian, M. Petrić, A. D. Mihalca). ERA5-Land hourly 2 m air temperature is converted into Dirofilarial
 Development Units (DDU) with four methods; for every grid cell, year and method the pipeline derives the period in
 which larvae can reach the infective stage in the mosquito, compares the methods and reproduces the tables and figures
@@ -133,7 +133,8 @@ Its record for the published run is `results/run_20260908_131817_6a83be93/VERIFI
 
 ## Citation
 
-Please cite the article (in review) and the software archive: Cocian AI. DDU-Romania. Zenodo.
+Please cite the article (in review) and the software archive: Cocian AI, Petrić M, Mihalca AD. DDU-Romania:
+Dirofilarial Development Units (DDU) pipeline and outputs for Romania, 2005-2024. Zenodo.
 https://doi.org/10.5281/zenodo.18843229 (all versions; each release has its own DOI). See `CITATION.cff`.
 
 ## Licences and data
