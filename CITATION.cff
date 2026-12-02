@@ -1,15 +1,29 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "DDU-Romania: Dirofilaria Development Unit (DDU) pipeline for Romania, 2005-2024"
+title: "DDU-Romania: Dirofilarial Development Units (DDU) pipeline and outputs for Romania, 2005-2024"
 type: software
 version: "1.0.0"
+date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/AdrianCocian/DDU-Romania"
 url: "https://github.com/AdrianCocian/DDU-Romania"
+doi: 10.5281/zenodo.18843229
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18843229
+    description: "Concept DOI of the Zenodo archive: all versions; it resolves to the latest version. Each release has its own version DOI."
 authors:
   - family-names: "Cocian"
     given-names: "Adrian Ionuț"
     orcid: "https://orcid.org/0009-0008-6329-0793"
+    affiliation: "Faculty of Veterinary Medicine, University of Agricultural Sciences and Veterinary Medicine (USAMV) Cluj-Napoca, Romania"
+  - family-names: "Petrić"
+    given-names: "Mina"
+    orcid: "https://orcid.org/0000-0003-3399-1405"
+    affiliation: "Avia-GIS NV, Zoersel, Belgium"
+  - family-names: "Mihalca"
+    given-names: "Andrei Daniel"
+    orcid: "https://orcid.org/0000-0001-6076-7914"
     affiliation: "Faculty of Veterinary Medicine, University of Agricultural Sciences and Veterinary Medicine (USAMV) Cluj-Napoca, Romania"
 keywords:
   - Dirofilaria
