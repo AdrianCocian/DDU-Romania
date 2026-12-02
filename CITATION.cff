@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "DDU-Romania: Dirofilarial Development Units (DDU) pipeline and outputs for Romania, 2005-2024"
 type: software
 version: "1.0.0"
+date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/AdrianCocian/DDU-Romania"
 url: "https://github.com/AdrianCocian/DDU-Romania"
